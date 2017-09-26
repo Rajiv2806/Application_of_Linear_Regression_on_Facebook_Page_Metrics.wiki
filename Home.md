@@ -1,1 +1,1 @@
-Prediction of Facebook post popularity using Linear-regression based on the historical page performance.
+Prediction of Facebook post popularity using Statistical approach of, Linear Regression modelling based on the historical page performance.
