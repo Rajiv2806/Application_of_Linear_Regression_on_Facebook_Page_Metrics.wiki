@@ -1,1 +1,1 @@
-Welcome to the Linear-regression--SA-2-Assignment-1 wiki!
+Prediction of Facebook post popularity using Linear-regression based on the historical page performance.
